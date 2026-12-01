@@ -46,23 +46,10 @@ const translations = {
     "projects.nodeData": "DATA",
     "projects.nodePeople": "PEOPLE",
     "projects.nodeAction": "ACTION",
-    "capabilities.eyebrow": "What a project looks like",
-    "capabilities.title": "From raw data to estimates and forecasts.",
-    "capabilities.summary":
-      "I have experience with collating and cleaning data, and putting it in a database, implementing data management systems, and using modelling to predict, estimate and forecast agricultural and forestry variables. If you're not sure if I can help with your project, please reach out and I will investigate if I can help.",
-    "capabilities.title1": "Collate and clean data, and put it in a database if desired",
-    "capabilities.description1":
-      "I work with you to collate the different data sources you have that are useful to your project, including harvest, aerial images, planting data, and many more. I can also plan and manage data collection on your property where you need data to be collected. I can then clean and organise the data, and put it in a database if desired.",
-    "capabilities.title2": "Modelling to predict, estimate and forecast agricultural and forestry variables",
-    "capabilities.description2":
-      "I use statistical and machine learning techniques to build models that can predict, estimate, and forecast various agricultural and forestry variables based on the data you provide.",
-    "capabilities.title3": "Provide predictions in the format that's best for you",
-    "capabilities.description3":
-      "I work with you to provide predictions in a format that you can use and understand. This can include dashboards, applications, or even a solution as simple as a daily email telling you your predictions for the next week or month.",
     "contact.eyebrow": "Start a conversation",
-    "contact.titleLine1": "Let's make",
-    "contact.titleLine2": "your data",
-    "contact.titleEmphasis": "help you.",
+    "contact.titleLine1": "Let's",
+    "contact.titleLine2": "work",
+    "contact.titleEmphasis": "together.",
     "contact.description":
       "Have an agricultural data challenge or an idea you're ready to explore?",
     "contact.link": "Connect on LinkedIn",
@@ -130,24 +117,10 @@ const translations = {
     "projects.nodeData": "DADOS",
     "projects.nodePeople": "PESSOAS",
     "projects.nodeAction": "AÇÃO",
-    "capabilities.eyebrow": "Como funciona um projeto",
-    "capabilities.title": "Dos dados brutos a estimativas e previsões.",
-    "capabilities.summary":
-      "Tenho experiência na recolha e limpeza de dados, na sua organização em bases de dados, na implementação de sistemas de gestão de dados e na utilização de modelos para prever e estimar variáveis agrícolas e florestais. Se não tiver a certeza de que posso ajudar no seu projeto, entre em contacto comigo e avaliarei como poderei ajudar.",
-    "capabilities.title1": "Recolher, limpar e, se desejar, armazenar dados numa base de dados",
-    "capabilities.description1":
-      "Trabalho consigo para reunir as diferentes fontes de dados úteis para o seu projeto, incluindo dados de colheita, imagens aéreas e dados de plantação, entre outros. Também posso planear e gerir a recolha de dados na sua exploração. Depois, posso limpar e organizar os dados e, se desejar, armazená-los numa base de dados.",
-    "capabilities.title2":
-      "Modelação para prever e estimar variáveis agrícolas e florestais",
-    "capabilities.description2":
-      "Utilizo técnicas estatísticas e de aprendizagem automática para criar modelos que permitem prever e estimar diferentes variáveis agrícolas e florestais com base nos dados que me fornecer.",
-    "capabilities.title3": "Previsões no formato mais adequado para si",
-    "capabilities.description3":
-      "Trabalho consigo para disponibilizar previsões num formato fácil de utilizar e compreender. Pode ser um painel de controlo, uma aplicação ou até uma solução simples, como um e-mail diário com previsões para a semana ou o mês seguintes.",
     "contact.eyebrow": "Vamos conversar",
-    "contact.titleLine1": "Vamos pôr",
-    "contact.titleLine2": "os seus dados",
-    "contact.titleEmphasis": "a trabalhar para si.",
+    "contact.titleLine1": "Vamos",
+    "contact.titleLine2": "trabalhar",
+    "contact.titleEmphasis": "juntos.",
     "contact.description":
       "Tem um desafio relacionado com dados agrícolas ou uma ideia que gostaria de explorar?",
     "contact.link": "Conecte-se pelo LinkedIn",

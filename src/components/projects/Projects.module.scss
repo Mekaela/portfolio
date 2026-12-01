@@ -1,6 +1,6 @@
 .projects {
   padding: 105px max(32px, calc((100% - 1180px) / 2)) 112px;
-  background: #eeece1;
+  background: #e4eddf;
 
   &__heading {
     display: flex;
@@ -61,8 +61,8 @@
     min-width: 0;
     height: 100%;
     padding: 12px 12px 22px;
-    border: 1px solid #dedccf;
-    background: #f7f5eb;
+    border: 1px solid #ccd9c5;
+    background: #f8fbf6;
     transition: border-color 160ms ease;
 
     h3 {
@@ -94,7 +94,7 @@
     display: block;
     height: 235px;
     overflow: hidden;
-    background: #eeece1;
+    background: #edf4e8;
   }
 
   &__image {
